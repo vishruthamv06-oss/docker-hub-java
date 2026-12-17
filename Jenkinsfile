@@ -18,7 +18,7 @@ pipeline {
         stage('GitHub Checkout') {
             steps {
                 git branch: 'main',
-                url: 'https://github.com/vishruthamv06-oss/devops2.git'
+                url: 'https://github.com/vishruthamv06-oss/docker-hub-java.git'
             }
         }
 
