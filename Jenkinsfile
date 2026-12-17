@@ -4,8 +4,8 @@ pipeline {
     agent any
 
     tools {
-        jdk 'JDK 25'
-        maven 'Maven-3.10'
+        jdk 'JDK17'
+        maven 'Maven3'
     }
 
     environment {
@@ -30,7 +30,7 @@ pipeline {
 
         stage('Test') {
             steps {
-                echo 'Java application build completed.'
+                echo 'Build completed successfully'
             }
         }
 
@@ -61,7 +61,7 @@ pipeline {
 
     post {
         success {
-            echo 'Docker Image Successfully Pushed to Docker Hub!'
+            echo 'Docker Image Successfully Pushed!'
         }
 
         failure {
